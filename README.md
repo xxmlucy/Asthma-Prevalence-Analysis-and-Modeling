@@ -18,7 +18,7 @@ Predicting state-level asthma mortality from U.S. census data, and estimating th
 
 ## Overview
 
-Final project for **UC Berkeley Data C102 (Data, Inference, and Decisions), Spring 2023**, on chronic disease and air quality.
+Final project for **UC Berkeley Data C102 (Data, Inference, and Decisions)**, on chronic disease and air quality.
 We combined CDC asthma indicators, American Community Survey census data, and CDC PM2.5 air-quality data to answer two questions:
 
 1. **Prediction:** Can we predict a state's age-adjusted asthma mortality (cases per million) from its annual census profile?
@@ -118,5 +118,5 @@ scikit-learn (decision tree, random forest, logistic regression, calibration).
 
 ## Acknowledgments
 
-Team project for UC Berkeley **Data C102**, Spring 2023, by **David Shen, Kaixin Lei, Oscar Li, and Lucy (Xiaomeng) Xu**.
+Team project for UC Berkeley **Data C102** by **David Shen, Kaixin Lei, Oscar Li, and Lucy (Xiaomeng) Xu**.
 Data from the CDC and the U.S. Census Bureau.
